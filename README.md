@@ -2,7 +2,7 @@
 
 # Hi, I'm Chinmay Agrawal 👋
 
-### Senior Quality Assurance Engineer | Test Automation | AI-Driven Testing
+### Quality Assurance Engineer | Test Automation | AI-Driven Testing
 
 **Building reliable software through smart testing and automation.**
 
